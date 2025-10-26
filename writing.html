@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Writing Band 9 Master Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 60px 20px;
+            background: rgba(255, 255, 255, 0.98);
+            border-radius: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .header h1 {
+            font-size: 3em;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 15px;
+        }
+
+        .header p {
+            font-size: 1.3em;
+            color: #666;
+            font-weight: 500;
+        }
+
+        .nav-buttons {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .nav-btn {
+            padding: 15px 20px;
+            background: white;
+            border: none;
+            border-radius: 15px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: 600;
+            color: #f5576c;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        .nav-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+        }
+
+        .nav-btn.active {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+        }
+
+        .section {
+            display: none;
+            background: white;
+            border-radius: 25px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            animation: fadeIn 0.5s ease;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .section h2 {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 2.5em;
+            margin-bottom: 25px;
+            border-bottom: 3px solid #f5576c;
+            padding-bottom: 10px;
+        }
+
+        .section h3 {
+            color: #f5576c;
+            font-size: 1.8em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        .section h4 {
+            color: #f093fb;
+            font-size: 1.4em;
+            margin-top: 20px;
+            margin-bottom: 12px;
+        }
+
+        .card {
+            background: linear-gradient(135deg, #fff5f7 0%, #ffeef5 100%);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-left: 5px solid #f5576c;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateX(10px);
+            box-shadow: 0 5px 20px rgba(245, 87, 108, 0.3);
+        }
+
+        .phrase-box {
+            background: #e8f5e9;
+            border-left: 5px solid #4caf50;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            font-family: 'Georgia', serif;
+            font-style: italic;
+        }
+
+        .phrase-box strong {
+            color: #2e7d32;
+            font-size: 1.1em;
+            font-style: normal;
+        }
+
+        .grammar-box {
+            background: #e3f2fd;
+            border-left: 5px solid #2196f3;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+        }
+
+        .grammar-box strong {
+            color: #1565c0;
+            font-size: 1.1em;
+        }
+
+        .warning-box {
+            background: #fff3e0;
+            border-left: 5px solid #ff9800;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+        }
+
+        .warning-box strong {
+            color: #e65100;
+            font-size: 1.1em;
+        }
+
+        .tip-box {
+            background: #f3e5f5;
+            border-left: 5px solid #9c27b0;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+        }
+
+        .tip-box strong {
+            color: #6a1b9a;
+            font-size: 1.1em;
+        }
+
+        .example-box {
+            background: #fafafa;
+            border: 2px dashed #757575;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.95em;
+            line-height: 1.6;
+        }
+
+        .criteria-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .criteria-item {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .criteria-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .criteria-item h4 {
+            color: white;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+
+        .criteria-item p {
+            font-size: 0.95em;
+            line-height: 1.6;
+        }
+
+        .vocab-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .vocab-item {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            border-radius: 12px;
+            font-size: 0.95em;
+            transition: all 0.3s ease;
+        }
+
+        .vocab-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        ul, ol {
+            margin-left: 25px;
+            margin-top: 10px;
+            line-height: 1.8;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .structure-box {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 20px 0;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .time-box {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+            text-align: center;
+            font-size: 1.1em;
+            font-weight: 600;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.98);
+            border-radius: 25px;
+            margin-top: 30px;
+        }
+
+        .footer p {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 1.2em;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>✍️ IELTS Writing Band 9 Master Guide</h1>
+            <p>Your Complete Strategy to Excel in Both Task 1 & Task 2</p>
+        </div>
+
+        <div class="nav-buttons">
+            <button class="nav-btn active" data-section="overview">📊 Overview</button>
+            <button class="nav-btn" data-section="task1">📈 Task 1 Complete</button>
+            <button class="nav-btn" data-section="task2">📝 Task 2 Complete</button>
+            <button class="nav-btn" data-section="grammar">📚 Grammar & Vocab</button>
+            <button class="nav-btn" data-section="phrases">💬 Essential Phrases</button>
+            <button class="nav-btn" data-section="traps">⚠️ Traps to Avoid</button>
+            <button class="nav-btn" data-section="timing">⏱️ Time Strategy</button>
+            <button class="nav-btn" data-section="checklist">✅ Final Checklist</button>
+        </div>
+
+        <!-- Overview Section -->
+        <div id="overview" class="section active">
+            <h2>📊 IELTS Writing Overview</h2>
+            
+            <div class="time-box">
+                <p>⏰ Total Time: 60 Minutes | Task 1: 20 min (150 words) | Task 2: 40 min (250 words)</p>
+            </div>
+
+            <h3>Band 9 Requirements</h3>
+            <div class="criteria-grid">
+                <div class="criteria-item">
+                    <h4>Task Achievement</h4>
+                    <p>Fully address all parts of task. Present fully developed response with relevant, extended ideas</p>
+                </div>
+                <div class="criteria-item">
+                    <h4>Coherence & Cohesion</h4>
+                    <p>Skillful paragraph management. Seamless cohesive devices. Clear progression throughout</p>
+                </div>
+                <div class="criteria-item">
+                    <h4>Lexical Resource</h4>
+                    <p>Wide range of vocabulary used naturally. Rare minor errors. Sophisticated word choice</p>
+                </div>
+                <div class="criteria-item">
+                    <h4>Grammatical Range</h4>
+                    <p>Wide range of structures. Full flexibility and accuracy. Error-free sentences</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <h4>The Golden Formula for Band 9</h4>
+                <ul>
+                    <li><strong>Accuracy:</strong> 95%+ error-free writing</li>
+                    <li><strong>Complexity:</strong> Mix of simple, compound, and complex sentences</li>
+                    <li><strong>Relevance:</strong> Every sentence addresses the task directly</li>
+                    <li><strong>Cohesion:</strong> Ideas flow naturally without mechanical linking</li>
+                    <li><strong>Vocabulary:</strong> Less common words used appropriately (not memorized lists)</li>
+                    <li><strong>Clarity:</strong> Examiner understands your point immediately</li>
+                </ul>
+            </div>
+
+            <div class="warning-box">
+                <strong>🚨 Critical Point:</strong> Task 2 is worth DOUBLE the marks of Task 1. If time is tight, prioritize Task 2 completion and quality!
+            </div>
+
+            <div class="tip-box">
+                <strong>💡 Band 9 Mindset:</strong> Don't just write to fill space. Write to communicate precise ideas with clarity and sophistication. Quality over quantity always!
+            </div>
+        </div>
+
+        <!-- Task 1 Section -->
+        <div id="task1" class="section">
+            <h2>📈 Task 1 Complete Mastery</h2>
+
+            <h3>Task 1 Types & Strategies</h3>
+
+            <div class="card">
+                <h4>1️⃣ Graphs & Charts (Line, Bar, Pie)</h4>
+                
+                <div class="structure-box">
+                    <strong>Perfect Structure (4 Paragraphs):</strong>
+                    <ol>
+                        <li><strong>Introduction (2 sentences):</strong> Paraphrase the question + Add overview statement</li>
+                        <li><strong>Overview (2-3 sentences):</strong> State 2-3 main trends/features (NO DATA)</li>
+                        <li><strong>Body 1 (3-4 sentences):</strong> Describe first key feature with specific data</li>
+                        <li><strong>Body 2 (3-4 sentences):</strong> Describe second key feature with specific data</li>
+                    </ol>
+                </div>
+
+                <div class="phrase-box">
+                    <strong>📝 Introduction Phrases:</strong><br>
+                    • "The line graph illustrates/depicts/compares..."<br>
+                    • "The chart provides information about..."<br>
+                    • "The diagram shows/presents data on..."<br>
+                    • "The graph delineates changes in..."
+                </div>
+
+                <div class="phrase-box">
+                    <strong>📝 Overview Phrases:</strong><br>
+                    • "Overall, it is evident that..."<br>
+                    • "At first glance, it is clear that..."<br>
+                    • "In general, the most noticeable feature is..."<br>
+                    • "On the whole, what stands out is that..."
+                </div>
+
+                <div class="phrase-box">
+                    <strong>📝 Describing Trends:</strong><br>
+                    <strong>Upward:</strong> increased, rose, grew, climbed, went up, surged, soared, rocketed, experienced an upward trend<br><br>
+                    <strong>Downward:</strong> decreased, fell, declined, dropped, went down, plummeted, plunged, witnessed a decline<br><br>
+                    <strong>Stability:</strong> remained stable, stayed constant, maintained the same level, plateaued, leveled off<br><br>
+                    <strong>Degree:</strong> dramatically, significantly, considerably, substantially, sharply, moderately, gradually, steadily, slightly
+                </div>
+
+                <div class="phrase-box">
+                    <strong>📝 Comparing Data:</strong><br>
+                    • "In contrast, ..." / "By comparison, ..."<br>
+                    • "While X increased, Y decreased"<br>
+                    • "X was higher than Y by..."<br>
+                    • "Y accounted for the largest share at..."<br>
+                    • "The figures for X and Y were similar at..."<br>
+                    • "There was a marked difference between..."
+                </div>
+
+                <div class="tip-box">
+                    <strong>💡 Pro Tip:</strong> Don't just list numbers. GROUP similar data together and COMPARE. Examiners want analysis, not description!
+                </div>
+            </div>
+
+            <div class="card">
+                <h4>2️⃣ Process Diagrams</h4>
+                
+                <div class="structure-box">
+                    <strong>Perfect Structure:</strong>
+                    <ol>
+                        <li><strong>Introduction:</strong> Paraphrase + state number of stages</li>
+                        <li><strong>Overview:</strong> Mention beginning and end of process</li>
+                        <li><strong>Body Paragraphs:</strong> Describe stages sequentially with sequencers</li>
+                    </ol>
+                </div>
+
+                <div class="phrase-box">
+                    <strong>📝 Process Sequencers:</strong><br>
+                    • Initially, First, To begin with, At the first stage<br>
+                    • Subsequently, Next, Then, Following this, After that<br>
+                    • Meanwhile, Simultaneously, At the same time<br>
+                    • Finally, Lastly, Ultimately, At the final stage<br>
+                    • Once this is complete, Upon completion of...
+                </div>
+
+                <div class="phrase-box">
+                    <strong>📝 Process Language:</strong><br>
+                    • "The process begins with..."<br>
+                    • "...is/are then transported to..."<br>
+                    • "At this stage, ... is/are mixed/heated/cooled"<br>
+                    • "The mixture is subsequently..."<br>
+                    • "...undergoes a process of..."<br>
+                    • "...is converted into..."
+                </div>
+
+                <div class="grammar-box">
+                    <strong>⚡ Grammar Hack:</strong> Use PASSIVE VOICE extensively in process diagrams!<br>
+                    ✅ "The materials are collected"<br>
+                    ❌ "Workers collect the materials"<br><br>
+                    Why? Process diagrams focus on the process, not the agent!
+                </div>
+            </div>
+
+            <div class="card">
+                <h4>3️⃣ Maps</h4>
+                
+                <div class="structure-box">
+                    <strong>Perfect Structure:</strong>
+                    <ol>
+                        <li><strong>Introduction:</strong> Paraphrase what the maps show</li>
+                        <li><strong>Overview:</strong> Mention the most significant changes</li>
+                        <li><strong>Body 1:</strong> Describe what has been removed/demolished</li>
+                        <li><strong>Body 2:</strong> Describe what has been added/constructed</li>
+                    </ol>
+                </div>
+
+                <div class="phrase-box">
+                    <strong>📝 Location Language:</strong><br>
+                    • in the north/south/east/west of...<br>
+                    • adjacent to, next to, beside, opposite<br>
+                    • to the left/right of...<br>
+                    • in the center/middle of...<br>
+                    • along the main road, near the entrance<br>
+                    • between X and Y, surrounded by...
+                </div>
+
+                <div class="phrase-box">
+                    <strong>📝 Change Language:</strong><br>
+                    • "X was demolished/removed/knocked down"<br>
+                    • "A new X was constructed/built/established"<br>
+                    • "The area was converted into..."<br>
+                    • "X was relocated to..."<br>
+                    • "X was extended/expanded/enlarged"<br>
+                    • "The road was widened/straightened"<br>
+                    • "Trees were planted/cut down"
+                </div>
+
+                <div class="tip-box">
+                    <strong>💡 Pro Tip:</strong> For maps showing changes over time, use PAST PASSIVE: "was built", "were removed", "has been converted"
+                </div>
+            </div>
+
+            <div class="card">
+                <h4>4️⃣ Tables</h4>
+                
+                <div class="phrase-box">
+                    <strong>📝 Presenting Figures:</strong><br>
+                    • "The figure for X stood at..."<br>
+                    • "X accounted for Y percent"<br>
+                    • "The highest/lowest figure was recorded for..."<br>
+                    • "Approximately/Roughly X percent of..."<br>
+                    • "The proportion of X was..."<br>
+                    • "X represented the majority/minority at..."
+                </div>
+
+                <div class="tip-box">
+                    <strong>💡 Pro Tip:</strong> With tables, organize by comparing rows OR columns, not mixing both. Choose the clearer comparison pattern!
+                </div>
+            </div>
+
+            <div class="warning-box">
+                <strong>🚨 Task 1 Common Mistakes:</strong>
+                <ul>
+                    <li>❌ No overview paragraph (guaranteed Band 6 maximum!)</li>
+                    <li>❌ Including personal opinions ("I think this is good")</li>
+                    <li>❌ Explaining WHY trends occur (just describe WHAT you see)</li>
+                    <li>❌ Writing fewer than 150 words</li>
+                    <li>❌ Copying the question word-for-word in introduction</li>
+                    <li>❌ Including specific data in overview paragraph</li>
+                </ul>
+            </div>
+
+            <div class="time-box">
+                <strong>⏱️ Task 1 Time Management:</strong><br>
+                3 min: Analyze graph + Plan | 15 min: Write | 2 min: Check
+            </div>
+        </div>
+
+        <!-- Task 2 Section -->
+        <div id="task2" class="section">
+            <h2>📝 Task 2 Complete Mastery</h2>
+
+            <h3>Task 2 Essay Types</h3>
+
+            <div class="card">
+                <h4>1️⃣ Opinion Essays (Agree/Disagree)</h4>
+                
+                <div class="structure-box">
+                    <strong>Perfect 4-Paragraph Structure:</strong>
+                    <ol>
+                        <li><strong>Introduction (3-4 sentences):</strong> Hook/Background + Paraphrase + State YOUR clear position</li>
+                        <li><strong>Body 1 (5-7 sentences):</strong> First main reason + explanation + example</li>
+                        <li><strong>Body 2 (5-7 sentences):</strong> Second main reason + explanation + example</li>
+                        <li><strong>Conclusion (2-3 sentences):</strong> Restate position + summarize main points</li>
+                    </ol>
+                </div>
+
+                <div class="phrase-box">
+                    <strong>📝 Stating Your Opinion:</strong><br>
+                    • "I completely agree/disagree with this statement"<br>
+                    • "In my opinion/view, ..."<br>
+                    • "I firmly believe that..."<br>
+                    • "From my perspective, ..."<br>
+                    • "I am convinced that..."<br>
+                    • "This essay will argue that..."
+                </div>
+
+                <div class="phrase-box">
+                    <strong>📝 Introducing Body Paragraphs:</strong><br>
+                    • "First and foremost, ..."<br>
+                    • "The primary reason is that..."<br>
+                    • "One compelling argument is..."<br>
+                    • "Another crucial point to consider is..."<br>
+                    • "Furthermore, it should be noted that..."
+                </div>
+
+                <div class="phrase-box">
+                    <strong>📝 Giving Examples:</strong><br>
+                    • "For instance, ..."<br>
+                    • "A clear example of this is..."<br>
+                    • "To illustrate, ..."<br>
+                    • "This is exemplified by..."<br>
+                    • "Take the case of..."<br>
+                    • "Research has shown that..."
+                </div>
+            </div>
+
+            <div class="card">
+                <h4>2️⃣ Discussion Essays (Discuss Both Views)</h4>
+                
+                <div class="structure-box">
+                    <strong>Perfect Structure (4-5 Paragraphs):</strong>
+                    <ol>
+                        <li><strong>Introduction:</strong> Paraphrase + state you'll discuss both views</li>
+                        <li><strong>Body 1:</strong> First viewpoint + reasons + example</li>
+                        <li><strong>Body 2:</strong> Second viewpoint + reasons + example</li>
+                        <li><strong>Body 3 (Optional):</strong> Your opinion (if asked)</li>
+                        <li><strong>Conclusion:</strong> Summarize both sides + state your position</li>
+                    </ol>
+                </div>
+
+                <div class="phrase-box">
+                    <strong>📝 Presenting Both Views:</strong><br>
+                    • "On the one hand, ... On the other hand, ..."<br>
+                    • "Proponents of X argue that..."<br>
+                    • "Those who support X claim that..."<br>
+                    • "Conversely, opponents maintain that..."<br>
+                    • "From another perspective, ..."<br>
+                    • "While some believe X, others contend that Y"
+                </div>
+
+                <div class="tip-box">
+                    <strong>💡 Pro Tip:</strong> Give EQUAL weight to both views! Don't make one paragraph significantly shorter – this looks biased and loses coherence marks.
+                </div>
+            </div>
+
+            <div class="card">
+                <h4>3️⃣ Advantages & Disadvantages Essays</h4>
+                
+                <div class="structure-box">
+                    <strong>Perfect Structure:</strong>
+                    <ol>
+                        <li><strong>Introduction:</strong> Paraphrase + state there are both advantages and disadvantages</li>
+                        <li><strong>Body 1:</strong> Advantages (2-3 advantages with explanations)</li>
+                        <li><strong>Body 2:</strong> Disadvantages (2-3 disadvantages with explanations)</li>
+                        <li><strong>Conclusion:</strong> Summarize + state which outweighs (if asked)</li>
+                    </ol>
+                </div>
+
+                <div class="phrase-box">
+                    <strong>📝 Advantages Phrases:</strong><br>
+                    • "One significant advantage is that..."<br>
+                    • "A key benefit of this is..."<br>
+                    • "This development brings several merits"<br>
+                    • "The primary advantage lies in..."<br>
+                    • "Another positive aspect is..."
+                </div>
+
+                <div class="phrase-box">
+                    <strong>📝 Disadvantages Phrases:</strong><br>
+                    • "However, this trend has certain drawbacks"<br>
+                    • "One major disadvantage is..."<br>
+                    • "A significant drawback is that..."<br>
+                    • "On the downside, ..."<br>
+                    • "This poses several challenges"<br>
+                    • "The main concern is that..."
+                </div>
+            </div>
+
+            <div class="card">
+                <h4>4️⃣ Problem & Solution Essays</h4>
+                
+                <div class="structure-box">
+                    <strong>Perfect Structure:</strong>
+                    <ol>
+                        <li><strong>Introduction:</strong> Paraphrase + state essay will discuss problems and solutions</li>
+                        <li><strong>Body 1:</strong> 2-3 Problems with explanations/examples</li>
+                        <li><strong>Body 2:</strong> 2-3 Solutions corresponding to problems</li>
+                        <li><strong>Conclusion:</strong> Summarize key problem and most effective solution</li>
+                    </ol>
+                </div>
+
+                <div class="phrase-box">
+                    <strong>📝 Identifying Problems:</strong><br>
+                    • "One pressing problem is..."<br>
+                    • "A major issue facing society is..."<br>
+                    • "This has led to several complications"<br>
+                    • "A significant concern is that..."<br>
+                    • "The root cause of this problem lies in..."
+                </div>
+
+                <div class="phrase-box">
+                    <strong>📝 Suggesting Solutions:</strong><br>
+                    • "A viable solution would be to..."<br>
+                    • "This issue could be addressed by..."<br>
+                    • "To tackle this problem, governments should..."<br>
+                    • "One effective measure is to..."<br>
+                    • "This can be mitigated through..."<br>
+                    • "Implementing X would help alleviate..."
+                </div>
+            </div>
+
+            <div class="card">
+                <h4>5️⃣ Two-Part (Direct Question) Essays</h4>
+                
+                <div class="structure-box">
+                    <strong>Perfect Structure:</strong>
+                    <ol>
+                        <li><strong>Introduction:</strong> Paraphrase + state you'll answer both questions</li>
+                        <li><strong>Body 1:</strong> Answer to Question 1 with reasons/examples</li>
+                        <li><strong>Body 2:</strong> Answer to Question 2 with reasons/examples</li>
+                        <li><strong>Conclusion:</strong> Briefly summarize both answers</li>
+                    </ol>
+                </div>
+
+                <div class="phrase-box">
+                    <strong>📝 Addressing Questions:</strong><br>
+                    • "Regarding the first question, ..."<br>
+                    • "As for the second question, ..."<br>
+                    • "To address the first point, ..."<br>
+                    • "Concerning the causes, ..."<br>
+                    • "With respect to potential solutions, ..."
+                </div>
+            </div>
+
+            <h3>How to Generate Ideas Quickly</h3>
+
+            <div class="card">
+                <h4>The PEEL Method for Body Paragraphs</h4>
+                <ul>
+                    <li><strong>P</strong> = Point (Topic sentence stating your main idea)</li>
+                    <li><strong>E</strong> = Explanation (Explain why/how this point is valid)</li>
+                    <li><strong>E</strong> = Example (Provide specific example or evidence)</li>
+                    <li><strong>L</strong> = Link (Connect back to question or forward to next point)</li>
+                </ul>
+
+                <div class="example-box">
+                    <strong>P:</strong> First and foremost, remote work significantly enhances employees' work-life balance.<br><br>
+                    <strong>E:</strong> This is because eliminating daily commutes frees up several hours that can be devoted to family, exercise, or personal development.<br><br>
+                    <strong>E:</strong> For instance, a recent survey by Stanford University found that remote workers reported 25% higher life satisfaction compared to office-based counterparts.<br><br>
+                    <strong>L:</strong> Consequently, this improved wellbeing often translates into increased productivity and company loyalty.
+                </div>
+            </div>
+
+            <div class="card">
+                <h4>Quick Idea Generation: SPECS Method</h4>
+                <ul>
+                    <li><strong>S</strong>ocial effects (how does it affect society/relationships?)</li>
+                    <li><strong>P</strong>ersonal effects (how does it affect individuals?)</li>
+                    <li><strong>E</strong>conomic effects (money, jobs, business?)</li>
+                    <li><strong>C</strong>ultural effects (traditions, values, lifestyle?)</li>
+                    <li><strong>S</strong>cientific/Environmental effects (technology, nature?)</li>
+                </ul>
+                <p>Choose the 2-3 most relevant categories for your essay!</p>
+            </div>
+
+            <div class="tip-box">
+                <strong>💡 Idea Generation Hack:</strong> Think of extremes! Ask yourself: "What's the BEST thing about this?" and "What's the WORST thing?" This generates strong arguments quickly.
+            </div>
+        </div>
+
+        <!-- Grammar & Vocabulary Section -->
+        <div id="grammar" class="section">
+            <h2>📚 Grammar & Vocabulary for Band 9</h2>
+
+            <h3>Essential Grammar Structures</h3>
+
+            <div class="grammar-box">
+                <strong>1. Complex Sentences (Mix these!):</strong><br><br>
+                <strong>Subordinate Clauses:</strong><br>
+                • Although/Though/Even though + clause<br>
+                • While/Whereas + clause<br>
+                • Because/Since/As + clause<br>
+                • If/Unless/Provided that + clause<br><br>
+                ✅ "Although technology has advanced rapidly, many people lack digital literacy."<br>
+                ✅ "While some argue for stricter laws, others believe education is more effective."
+            </div>
+
+            <div class="grammar-box">
+                <strong>2. Relative Clauses:</strong><br><br>
+                • which (for things/ideas)<br>
+                • who/whom (for people)<br>
+                • where (for places)<br>
+                • whose (for possession)<br><br>
+                ✅ "Students who study abroad often develop greater cultural awareness."<br>
+                ✅ "This approach, which has been adopted globally, yields promising results."
+            </div>
+
+            <div class="grammar-box">
+                <strong>3. Participle Clauses (Band 8-9!):</strong><br><br>
+                ✅ "Having completed their education, young people face uncertain job prospects."<br>
+                ✅ "Built in the 19th century, the bridge remains a vital transport link."<br>
+                ✅ "Considering the evidence, it becomes clear that..."
+            </div>
+
+            <div class="grammar-box">
+                <strong>4. Conditional Sentences:</strong><br><br>
+                <strong>First Conditional:</strong> If + present, will + verb<br>
+                ✅ "If governments invest in education, societies will prosper."<br><br>
+                <strong>Second Conditional:</strong> If + past, would + verb<br>
+                ✅ "If students had more freedom, they would learn more effectively."<br><br>
+                <strong>Mixed Conditional (Band 9!):</strong><br>
+                ✅ "If society had prioritized sustainability earlier, we would not be facing this crisis now."
+            </div>
+
+            <div class="grammar-box">
+                <strong>5. Passive Voice (Essential!):</strong><br><br>
+                ✅ "This phenomenon can be attributed to..."<br>
+                ✅ "It is widely believed that..."<br>
+                ✅ "Steps must be taken to address..."<br>
+                ✅ "The issue has been exacerbated by..."<br>
+                ✅ "Solutions are being implemented in several countries."
+            </div>
+
+            <div class="grammar-box">
+                <strong>6. Inversion (Advanced Band 9!):</strong><br><br>
+                ✅ "Not only does this benefit individuals, but it also strengthens communities."<br>
+                ✅ "Rarely has such rapid change been witnessed."<br>
+                ✅ "Never before have young people faced such challenges."<br>
+                ✅ "Only by addressing these issues can we achieve progress."
+            </div>
+
+            <div class="grammar-box">
+                <strong>7. Cleft Sentences (Emphasis):</strong><br><br>
+                ✅ "What concerns me most is the lack of funding."<br>
+                ✅ "It is education that holds the key to progress."<br>
+                ✅ "What we need is a comprehensive strategy."
+            </div>
+
+            <h3>Vocabulary Enhancement</h3>
+
+            <div class="vocab-grid">
+                <div class="vocab-item">
+                    <strong>Instead of "important":</strong><br>
+                    crucial, vital, essential, significant, pivotal, paramount, fundamental
+                </div>
+                <div class="vocab-item">
+                    <strong>Instead of "good":</strong><br>
+                    beneficial, advantageous, favorable, positive, valuable, constructive
+                </div>
+                <div class="vocab-item">
+                    <strong>Instead of "bad":</strong><br>
+                    detrimental, harmful, adverse, negative, deleterious, damaging
+                </div>
+                <div class="vocab-item">
+                    <strong>Instead of "big":</strong><br>
+                    substantial, considerable, significant, extensive, massive, immense
+                </div>
+                <div class="vocab-item">
+                    <strong>Instead of "show":</strong><br>
+                    demonstrate, illustrate, indicate, reveal, reflect, exhibit, manifest
+                </div>
+                <div class="vocab-item">
+                    <strong>Instead of "think":</strong><br>
+                    believe, consider, maintain, contend, argue, assert, posit
+                </div>
+                <div class="vocab-item">
+                    <strong>Instead of "many":</strong><br>
+                    numerous, countless, a multitude of, an array of, a plethora of
+                </div>
+                <div class="vocab-item">
+                    <strong>Instead of "more and more":</strong><br>
+                    increasingly, progressively, continually, growing numbers of
+                </div>
+            </div>
+
+            <div class="card">
+                <h4>Academic Collocations (Band 9 Gold!)</h4>
+                <ul>
+                    <li>exert influence/pressure on</li>
+                    <li>pose a threat/challenge to</li>
+                    <li>raise awareness of</li>
+                    <li>address/tackle an issue</li>
+                    <li>implement measures/policies</li>
+                    <li>foster/promote development</li>
+                    <li>alleviate/mitigate problems</li>
+                    <li>enhance/improve quality</li>
+                    <li>conduct/carry out research</li>
+                    <li>yield/produce results</li>
+                    <li>undergo/experience change</li>
+                    <li>achieve/attain goals</li>
+                </ul>
+            </div>
+
+            <div class="warning-box">
+                <strong>🚨 Vocabulary Mistakes to Avoid:</strong>
+                <ul>
+                    <li>❌ Don't use memorized templates word-for-word</li>
+                    <li>❌ Don't use overly complicated words incorrectly</li>
+                    <li>❌ Don't repeat the same word 5+ times (use synonyms!)</li>
+                    <li>❌ Don't use informal language ("kids" → "children")</li>
+                    <li>❌ Don't use contractions (don't → do not)</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Essential Phrases Section -->
+        <div id="phrases" class="section">
+            <h2>💬 Essential Phrases Bank</h2>
+
+            <h3>Introduction Phrases</h3>
+            <div class="phrase-box">
+                <strong>Background/Context:</strong><br>
+                • "In recent years/decades, ..."<br>
+                • "In today's rapidly changing world, ..."<br>
+                • "The issue of [topic] has garnered considerable attention"<br>
+                • "There is an ongoing debate concerning..."<br>
+                • "With the advent of [X], ..."
+            </div>
+
+            <div class="phrase-box">
+                <strong>Thesis Statements:</strong><br>
+                • "This essay will examine/explore/analyze..."<br>
+                • "This essay will discuss both perspectives before concluding that..."<br>
+                • "I firmly believe that..."<br>
+                • "While there are valid arguments on both sides, I contend that..."
+            </div>
+
+            <h3>Cohesive Devices</h3>
+
+            <div class="card">
+                <h4>Addition & Reinforcement</h4>
+                <div class="phrase-box">
+                    • Furthermore, Moreover, Additionally<br>
+                    • In addition to this, What is more<br>
+                    • Not only... but also...<br>
+                    • Similarly, Likewise<br>
+                    • Equally important is...
+                </div>
+            </div>
+
+            <div class="card">
+                <h4>Contrast & Concession</h4>
+                <div class="phrase-box">
+                    • However, Nevertheless, Nonetheless<br>
+                    • On the contrary, Conversely<br>
+                    • Despite this, In spite of<br>
+                    • Although this may be true, ...<br>
+                    • That said, Having said that<br>
+                    • While it is true that X, Y...
+                </div>
+            </div>
+
+            <div class="card">
+                <h4>Cause & Effect</h4>
+                <div class="phrase-box">
+                    • Consequently, As a result, Therefore<br>
+                    • This has led to / resulted in<br>
+                    • Due to / Owing to<br>
+                    • For this reason<br>
+                    • The primary consequence is that...
+                </div>
+            </div>
+
+            <div class="card">
+                <h4>Emphasis & Clarification</h4>
+                <div class="phrase-box">
+                    • Indeed, In fact, Actually<br>
+                    • Specifically, Particularly, Especially<br>
+                    • It should be noted that...<br>
+                    • It is worth mentioning that...<br>
+                    • The key point is that...
+                </div>
+            </div>
+
+            <div class="card">
+                <h4>Exemplification</h4>
+                <div class="phrase-box">
+                    • For instance, For example<br>
+                    • To illustrate this point<br>
+                    • A case in point is...<br>
+                    • This is exemplified by...<br>
+                    • Take the case of...<br>
+                    • Such as, including, particularly
+                </div>
+            </div>
+
+            <h3>Opinion & Argumentation</h3>
+
+            <div class="phrase-box">
+                <strong>Expressing Strong Opinion:</strong><br>
+                • "I strongly believe/maintain that..."<br>
+                • "It is my firm conviction that..."<br>
+                • "There is no doubt that..."<br>
+                • "It is indisputable that..."<br>
+                • "I am firmly of the opinion that..."
+            </div>
+
+            <div class="phrase-box">
+                <strong>Balanced Opinion:</strong><br>
+                • "While I acknowledge that X, I believe Y"<br>
+                • "Although there are merits to X, I would argue that Y"<br>
+                • "To a certain extent, I agree that... However,..."<br>
+                • "I partially agree with this view"
+            </div>
+
+            <div class="phrase-box">
+                <strong>Acknowledging Other Views:</strong><br>
+                • "Admittedly, ..."<br>
+                • "It is certainly true that..."<br>
+                • "Proponents of this view argue that..."<br>
+                • "Some people contend that..."<br>
+                • "Critics claim that..."
+            </div>
+
+            <div class="phrase-box">
+                <strong>Making Recommendations:</strong><br>
+                • "It is imperative that..."<br>
+                • "Governments should prioritize..."<br>
+                • "It is essential to implement..."<br>
+                • "Steps must be taken to..."<br>
+                • "A multi-faceted approach is required"
+            </div>
+
+            <div class="tip-box">
+                <strong>💡 Cohesion Hack:</strong> Don't start EVERY sentence with a linking word! Use them strategically (2-3 per paragraph). Too many makes writing mechanical.
+            </div>
+        </div>
+
+        <!-- Traps Section -->
+        <div id="traps" class="section">
+            <h2>⚠️ Common Traps & How to Avoid Them</h2>
+
+            <div class="warning-box">
+                <strong>🚨 Trap #1: Memorized Templates</strong>
+                <p>Examiners INSTANTLY recognize memorized essays. Results in Band 5-6 maximum!</p>
+                <p><strong>Solution:</strong> Learn flexible phrases and structures, not complete essays.</p>
+            </div>
+
+            <div class="warning-box">
+                <strong>🚨 Trap #2: Not Answering the Question</strong>
+                <p>Writing a good essay about the wrong topic = low Task Achievement</p>
+                <p><strong>Solution:</strong> Underline key words. Check after each paragraph: "Does this address the question?"</p>
+            </div>
+
+            <div class="warning-box">
+                <strong>🚨 Trap #3: Over-generalizing</strong>
+                <p>❌ "Everyone thinks..." / "All students..." / "Nobody believes..."</p>
+                <p><strong>Solution:</strong> Use qualifiers: "Many people", "Some argue", "In numerous cases"</p>
+            </div>
+
+            <div class="warning-box">
+                <strong>🚨 Trap #4: Informal Language</strong>
+                <p>❌ "kids", "a lot of", "get", "stuff", "really good"</p>
+                <p><strong>Solution:</strong> Use formal: "children", "numerous", "obtain", "highly beneficial"</p>
+            </div>
+
+            <div class="warning-box">
+                <strong>🚨 Trap #5: Repetition Without Paraphrasing</strong>
+                <p>Repeating question word-for-word or same vocabulary repeatedly</p>
+                <p><strong>Solution:</strong> Create synonym list for key question words before writing</p>
+            </div>
+
+            <div class="warning-box">
+                <strong>🚨 Trap #6: One-Sentence Paragraphs</strong>
+                <p>Body paragraphs should be 100-120 words (5-8 sentences)</p>
+                <p><strong>Solution:</strong> Use PEEL structure. Add more explanation or examples.</p>
+            </div>
+
+            <div class="warning-box">
+                <strong>🚨 Trap #7: Going Off-Topic</strong>
+                <p>Including interesting but irrelevant information</p>
+                <p><strong>Solution:</strong> Every sentence must relate to the question. If unsure, cut it!</p>
+            </div>
+
+            <div class="warning-box">
+                <strong>🚨 Trap #8: Poor Handwriting</strong>
+                <p>Examiners can't give marks for what they can't read!</p>
+                <p><strong>Solution:</strong> Practice handwriting. Write clearly, leave space between words.</p>
+            </div>
+
+            <div class="warning-box">
+                <strong>🚨 Trap #9: Word Count Mistakes</strong>
+                <p>Too few = penalty. But 350+ words wastes time!</p>
+                <p><strong>Solution:</strong> Aim for 270-280 (Task 2), 170-180 (Task 1)</p>
+            </div>
+
+            <div class="warning-box">
+                <strong>🚨 Trap #10: No Planning</strong>
+                <p>Starting immediately leads to disorganized essays</p>
+                <p><strong>Solution:</strong> ALWAYS spend 5 min planning Task 2, 3 min for Task 1</p>
+            </div>
+
+            <div class="warning-box">
+                <strong>🚨 Trap #11: Complex Grammar Mistakes</strong>
+                <p>Attempting advanced structures you're not confident with</p>
+                <p><strong>Solution:</strong> Mix simple and complex. Better accurate than complex!</p>
+            </div>
+
+            <div class="warning-box">
+                <strong>🚨 Trap #12: No Conclusion</strong>
+                <p>Running out of time and skipping conclusion</p>
+                <p><strong>Solution:</strong> Write conclusion even if 2 sentences. No conclusion = Band 6 max!</p>
+            </div>
+        </div>
+
+        <!-- Timing Section -->
+        <div id="timing" class="section">
+            <h2>⏱️ Perfect Time Management Strategy</h2>
+
+            <div class="time-box">
+                <strong>⏰ 60-Minute Breakdown</strong><br>
+                Task 1: 20 minutes | Task 2: 40 minutes
+            </div>
+
+            <h3>Task 1 Timeline (20 minutes)</h3>
+            <div class="structure-box">
+                <strong>Minute 0-3: Analyze & Plan</strong>
+                <ul>
+                    <li>Identify type (graph/chart/map/process)</li>
+                    <li>Note time period</li>
+                    <li>Identify key features/trends</li>
+                    <li>Decide paragraph organization</li>
+                    <li>Write quick notes for overview</li>
+                </ul>
+                
+                <strong>Minute 3-17: Write</strong>
+                <ul>
+                    <li>Introduction (2 min): Paraphrase</li>
+                    <li>Overview (3 min): Main features NO data</li>
+                    <li>Body 1 (6 min): First detail with data</li>
+                    <li>Body 2 (6 min): Second detail with data</li>
+                </ul>
+                
+                <strong>Minute 17-20: Check</strong>
+                <ul>
+                    <li>Count words (170-190)</li>
+                    <li>Check spelling, numbers</li>
+                    <li>Check grammar</li>
+                    <li>Verify overview exists!</li>
+                </ul>
+            </div>
+
+            <h3>Task 2 Timeline (40 minutes)</h3>
+            <div class="structure-box">
+                <strong>Minute 0-5: Analyze & Plan</strong>
+                <ul>
+                    <li>Read question 3 times, underline keywords</li>
+                    <li>Identify essay type</li>
+                    <li>Brainstorm 2 main ideas</li>
+                    <li>Plan examples for each</li>
+                    <li>Decide position (if required)</li>
+                    <li>Write quick outline</li>
+                </ul>
+                
+                <strong>Minute 5-35: Write</strong>
+                <ul>
+                    <li>Introduction (5 min): 3-4 sentences</li>
+                    <li>Body 1 (12 min): PEEL, 6-8 sentences</li>
+                    <li>Body 2 (12 min): PEEL, 6-8 sentences</li>
+                    <li>Conclusion (6 min): 2-3 sentences</li>
+                </ul>
+                
+                <strong>Minute 35-40: Check</strong>
+                <ul>
+                    <li>Count words (270-290)</li>
+                    <li>Answered ALL parts?</li>
+                    <li>Check spelling/grammar</li>
+                    <li>Check articles (a/an/the)</li>
+                    <li>Check verb tenses</li>
+                    <li>Conclusion exists!</li>
+                </ul>
+            </div>
+
+            <div class="tip-box">
+                <strong>💡 Pro Hack:</strong> Do Task 2 FIRST! It's worth double. Better incomplete Task 1 than Task 2.
+            </div>
+
+            <div class="warning-box">
+                <strong>🚨 If Running Out of Time:</strong>
+                <ul>
+                    <li>Priority 1: Finish Task 2 conclusion</li>
+                    <li>Priority 2: Complete Task 1 overview</li>
+                    <li>Priority 3: Meet minimum word counts</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Checklist Section -->
+        <div id="checklist" class="section">
+            <h2>✅ Band 9 Final Checklist</h2>
+
+            <h3>Before Exam Day</h3>
+            <div class="card">
+                <h4>✅ Preparation Checklist</h4>
+                <ul>
+                    <li>□ Written 20+ practice Task 1s covering all types</li>
+                    <li>□ Written 20+ practice Task 2s covering all types</li>
+                    <li>□ Practiced under strict exam conditions</li>
+                    <li>□ Memorized 50+ academic collocations</li>
+                    <li>□ Can write legibly for 60 minutes</li>
+                    <li>□ Know structure for each essay type</li>
+                    <li>□ Can generate ideas in 3-5 minutes</li>
+                    <li>□ Read 20+ model Band 9 essays</li>
+                    <li>□ Understand all 4 marking criteria</li>
+                </ul>
+            </div>
+
+            <h3>During the Exam</h3>
+            <div class="card">
+                <h4>✅ Task 1 Checklist</h4>
+                <ul>
+                    <li>□ Paraphrased question (not copied)</li>
+                    <li>□ Separate overview paragraph</li>
+                    <li>□ Overview has NO specific data</li>
+                    <li>□ Body has specific data/numbers</li>
+                    <li>□ Compared data, not just listed</li>
+                    <li>□ Used variety of vocabulary</li>
+                    <li>□ No personal opinions</li>
+                    <li>□ 150+ words (aim 170-180)</li>
+                    <li>□ Past tense for past data</li>
+                    <li>□ All spelling correct</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h4>✅ Task 2 Checklist</h4>
+                <ul>
+                    <li>□ Answered ALL parts of question</li>
+                    <li>□ Clear position stated (if opinion essay)</li>
+                    <li>□ Introduction paraphrases question</li>
+                    <li>□ Each body paragraph 100-120 words</li>
+                    <li>□ Used PEEL structure</li>
+                    <li>□ Included relevant examples</li>
+                    <li>□ Ideas progress logically</li>
+                    <li>□ Used cohesive devices (not too many!)</li>
+                    <li>□ Mix of simple and complex sentences</li>
+                    <li>□ Formal language throughout</li>
+                    <li>□ No contractions</li>
+                    <li>□ Varied vocabulary (synonyms)</li>
+                    <li>□ Strong conclusion restating position</li>
+                    <li>□ 250+ words (aim 270-280)</li>
+                    <li>□ All spelling/grammar checked</li>
+                </ul>
+            </div>
+
+            <h3>Final Week Strategy</h3>
+            <div class="structure-box">
+                <strong>7 Days Before:</strong>
+                <ul>
+                    <li>Do 2 full practice tests under exam conditions</li>
+                    <li>Review all essay structures</li>
+                    <li>Revise key vocabulary and phrases</li>
+                </ul>
+
+                <strong>3 Days Before:</strong>
+                <ul>
+                    <li>Do 1 final timed practice</li>
+                    <li>Review common mistakes</li>
+                    <li>Practice handwriting speed</li>
+                </ul>
+
+                <strong>1 Day Before:</strong>
+                <ul>
+                    <li>Light review only</li>
+                    <li>Read 2-3 model essays</li>
+                    <li>Rest well - sleep 8 hours!</li>
+                </ul>
+
+                <strong>Exam Day:</strong>
+                <ul>
+                    <li>Arrive early, stay calm</li>
+                    <li>Read questions carefully</li>
+                    <li>Plan before writing</li>
+                    <li>Manage time strictly</li>
+                    <li>Check your work!</li>
+                </ul>
+            </div>
+
+            <div class="tip-box">
+                <strong>💡 Final Motivation:</strong> Band 9 is achievable with consistent practice! Focus on clarity, relevance, and accuracy. Write naturally, not mechanically. Trust your preparation!
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>🌟 Write with Purpose. Express with Clarity. Achieve Band 9! 🌟</p>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.nav-btn');
+            const sections = document.querySelectorAll('.section');
+
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetSection = this.getAttribute('data-section');
+                    
+                    buttons.forEach(btn => btn.classList.remove('active'));
+                    sections.forEach(section => section.classList.remove('active'));
+                    
+                    this.classList.add('active');
+                    document.getElementById(targetSection).classList.add('active');
+                    
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
